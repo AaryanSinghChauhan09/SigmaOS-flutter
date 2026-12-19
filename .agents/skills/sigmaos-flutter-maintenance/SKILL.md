@@ -1,6 +1,6 @@
 ---
 name: sigmaos-flutter-maintenance
-description: Maintain SigmaOS-flutter (system): Flutter desktop and embedded UI runtime for SigmaOS
+description: "Maintain SigmaOS-flutter (system): Flutter desktop and embedded UI runtime for SigmaOS"
 ---
 
 # SigmaOS-flutter Maintenance & Parity Skill
